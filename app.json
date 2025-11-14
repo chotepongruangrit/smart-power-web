@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "smart-power-web",
+    "slug": "smart-power-web",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "platforms": ["ios", "android", "web"],
+    "scheme": "smartpowerweb",
+    "web": { "bundler": "metro" }
+  }
+}
